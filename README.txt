@@ -37,8 +37,14 @@ APP LINKS AND CONTENT
 Edit apps.js for descriptions, features, workflows and links. Each app can have
 one or more official access links. Example shape (replace with actual values):
 {label:'Open website',url:'https://your-real-site.example/',icon:'globe',platform:'Website',note:'Official site'}
-Only Akaora Connect's four supplied links are configured. Other apps explicitly
-show that platform and download information is not listed. Feature descriptions
+Akaora Inventory's Android APK is now listed using the supplied release URL:
+https://archive.org/download/akaora-inventory-owner-v-1.2.5/Akaora-Inventory.apk
+The displayed release version (v1.2.5) comes from the URL. The APK itself is
+not bundled, and system requirements have not been supplied. The Android
+platform catalog now includes both Inventory and Connect.
+Akaora Connect's four supplied links and Akaora Barcode Studio's web app
+(https://barcodestudio.akaoratechnologies.in/) remain configured. Other apps
+explicitly show that platform and download information is not listed. Feature descriptions
 are proposed catalog copy based on the supplied app names, screenshots and prior
 information; verify against each production release before publishing.
 
