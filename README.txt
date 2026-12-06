@@ -89,3 +89,12 @@ Set AKAORA_ANALYTICS_ENABLED=false in firebase-config.js if you do not want
 Analytics collection; review consent/privacy requirements before publishing.
 Provider enablement, authorized domains, and real sign-in must be verified in
 your deployed site. These project settings cannot be changed by the ZIP itself.
+
+CUSTOM CONTEXT MENU
+-------------------
+Right-click on non-editable store content for the Akaora menu. App cards and
+hero icons also offer app-specific actions. Shift+F10 or the context-menu key
+opens the menu from the focused item; arrow keys and Escape are supported.
+Search and account inputs retain native selection and editing menus.
+Non-editable content has text selection disabled. This is a UX preference,
+not security or copy protection. Browser developer tools are not blocked.
